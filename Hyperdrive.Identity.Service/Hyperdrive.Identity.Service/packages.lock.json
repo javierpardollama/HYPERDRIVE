@@ -1295,10 +1295,10 @@
       },
       "OpenTelemetry.Instrumentation.Runtime": {
         "type": "Transitive",
-        "resolved": "1.21.0",
-        "contentHash": "CpkfBbVIHR6Jn8QrGwt7RtOEDyKOHL2rs9HL+5ckzvlsvQiJ5lHD/qvB7NqJuFZIvXnACSYB7AD0ycXITPQFPg==",
+        "resolved": "1.22.0",
+        "contentHash": "fHlOPP0ySrwQHKFtFC42j32z3CwkTXxDTpxLAQn6wN/SO+6rivh5SOgsJdqAFFIm1HpDFuI0VSSh/E+veighKA==",
         "dependencies": {
-          "OpenTelemetry.Api": "[1.21.0, 2.0.0)"
+          "OpenTelemetry.Api": "[1.22.0, 2.0.0)"
         }
       },
       "OpenTelemetry.PersistentStorage.Abstractions": {
@@ -1487,7 +1487,7 @@
           "Microsoft.VisualStudio.Web.CodeGeneration.Design": "[10.0.3, )",
           "Npgsql.EntityFrameworkCore.PostgreSQL": "[11.0.0, )",
           "OpenTelemetry.Exporter.OpenTelemetryProtocol": "[1.22.0, )",
-          "OpenTelemetry.Instrumentation.Runtime": "[1.21.0, )",
+          "OpenTelemetry.Instrumentation.Runtime": "[1.22.0, )",
           "Swashbuckle.AspNetCore": "[11.0.1, )"
         }
       }

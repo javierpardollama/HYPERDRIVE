@@ -1204,8 +1204,8 @@
       },
       "MongoDB.Bson": {
         "type": "Transitive",
-        "resolved": "3.14.1",
-        "contentHash": "ljmATiszGAAQC1nYudvdCTBJF96x2nOy1c4CBDw7vfUggDTL9NOdO93b2C8t7IAycerWNveDLwsfeELYRDxhjw=="
+        "resolved": "3.14.2",
+        "contentHash": "hz8lPIMbL+aX7qDRIxO74bO71n0BN3oVdXO1a5Fn+MyXtk8PuqLNzoayxfhKoa9yFMEHea7oRFyuweGSl7pCgQ=="
       },
       "MongoDB.Driver": {
         "type": "Transitive",
@@ -1376,10 +1376,10 @@
       },
       "OpenTelemetry.Instrumentation.Runtime": {
         "type": "Transitive",
-        "resolved": "1.21.0",
-        "contentHash": "CpkfBbVIHR6Jn8QrGwt7RtOEDyKOHL2rs9HL+5ckzvlsvQiJ5lHD/qvB7NqJuFZIvXnACSYB7AD0ycXITPQFPg==",
+        "resolved": "1.22.0",
+        "contentHash": "fHlOPP0ySrwQHKFtFC42j32z3CwkTXxDTpxLAQn6wN/SO+6rivh5SOgsJdqAFFIm1HpDFuI0VSSh/E+veighKA==",
         "dependencies": {
-          "OpenTelemetry.Api": "[1.21.0, 2.0.0)"
+          "OpenTelemetry.Api": "[1.22.0, 2.0.0)"
         }
       },
       "OpenTelemetry.PersistentStorage.Abstractions": {
@@ -1572,7 +1572,7 @@
         "type": "Project",
         "dependencies": {
           "Microsoft.AspNetCore.Authentication.JwtBearer": "[11.0.1, )",
-          "MongoDB.Bson": "[3.14.1, )"
+          "MongoDB.Bson": "[3.14.2, )"
         }
       },
       "hyperdrive.intelligence.infrastructure": {
@@ -1589,7 +1589,7 @@
           "Microsoft.VisualStudio.Web.CodeGeneration.Design": "[10.0.3, )",
           "MongoDB.EntityFrameworkCore": "[11.0.0, )",
           "OpenTelemetry.Exporter.OpenTelemetryProtocol": "[1.22.0, )",
-          "OpenTelemetry.Instrumentation.Runtime": "[1.21.0, )",
+          "OpenTelemetry.Instrumentation.Runtime": "[1.22.0, )",
           "Swashbuckle.AspNetCore": "[11.0.1, )"
         }
       }
