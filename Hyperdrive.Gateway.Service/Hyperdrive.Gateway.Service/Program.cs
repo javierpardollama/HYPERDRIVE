@@ -1,9 +1,9 @@
 using Hyperdrive.Gateway.Application.Installers;
 using Hyperdrive.Gateway.Infrastructure.Installers;
 
-var builder = WebApplication.CreateBuilder(args);
+var @builder = WebApplication.CreateBuilder(args);
 
-builder.Configuration.AddEnvironmentVariables();
+@builder.Configuration.AddEnvironmentVariables();
 
 var @jwtSettings = @builder.InstallJwtSetttings();
 
@@ -42,6 +42,6 @@ var @app = @builder.Build();
 @app.MapControllers();
 
 // 8. Ocelot
-await app.UseApiGateway();
+await @app.UseApiGateway();
 
 await @app.RunAsync();
