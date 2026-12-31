@@ -1,4 +1,0 @@
-{
-    "include": ["src/**/*.ts"],
-    "exclude": ["src/**/*.spec.ts", "src/app/file-to-exclude.ts"]
-  }
