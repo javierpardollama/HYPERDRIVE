@@ -7,7 +7,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "Hyperdrive.Client": {
+    "hyperdrive.client": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -101,13 +101,13 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "Hyperdrive.Client:build:production"
+              "buildTarget": "hyperdrive.client:build:production"
             },
             "staging": {
-              "buildTarget": "Hyperdrive.Client:build:staging"
+              "buildTarget": "hyperdrive.client:build:staging"
             },
             "development": {
-              "buildTarget": "Hyperdrive.Client:build:development"
+              "buildTarget": "hyperdrive.client:build:development"
             }
           },
           "defaultConfiguration": "development"
